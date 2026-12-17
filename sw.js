@@ -1,5 +1,5 @@
 const CACHE = 'mellow-shell-v1';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.jpg'];
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.jpg', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
   self.skipWaiting();
