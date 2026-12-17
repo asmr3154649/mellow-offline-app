@@ -1,0 +1,15 @@
+{
+  "id": ".",
+  "name": "mellow. — ちいさな写真日記",
+  "short_name": "mellow.",
+  "description": "写真と日々を自分の端末に残す、オフラインの小さな写真日記アプリ",
+  "lang": "ja-JP",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaf7",
+  "theme_color": "#fffaf7",
+  "icons": [
+    { "src": "./icon.jpg", "sizes": "256x256", "type": "image/jpeg", "purpose": "any" }
+  ]
+}
